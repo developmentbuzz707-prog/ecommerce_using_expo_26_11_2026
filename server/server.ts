@@ -10,6 +10,7 @@ const app = express();
 //connect to MongoDB
 await connectDB()
 
+//clerk webhook sadded
 app.post('/api/clerk', express.raw({type: 'application/json'}), clerkwebhook)
 
 // Middleware
