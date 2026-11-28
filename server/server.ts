@@ -3,11 +3,14 @@ import express, { Request, Response } from 'express';
 import cors from "cors";
 import connectDB from "./config/db.js";
 import { clerkMiddleware } from '@clerk/express'
+import { clerkwebhook } from "./controllers/webhooks.js";
 
 const app = express();
 
 //connect to MongoDB
 await connectDB()
+
+app.post('/api/clerk', express.raw({type: 'application/json'}), clerkwebhook)
 
 // Middleware
 app.use(cors())
