@@ -10,7 +10,7 @@ const app = express();
 //connect to MongoDB
 await connectDB()
 
-app.post('/api/clerk', express.raw({type: 'application/json'}), clerkwebhook);
+app.post('/api/clerk', express.raw({type: 'application/json'}), clerkwebhook)
 
 // Middleware
 app.use(cors())
