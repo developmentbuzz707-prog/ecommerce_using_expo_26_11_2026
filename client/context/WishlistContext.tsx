@@ -2,7 +2,7 @@ import { dummyWishlist } from "@/assets/assets";
 import { Product, WishlistContextType } from "@/constants/types";
 import { createContext, ReactNode, useContext, useEffect, useState } from "react";
 
-
+const data = "adsdasdas";
 
 const WishlistContext = createContext<WishlistContextType | undefined>(undefined)
 
